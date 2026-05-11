@@ -1,0 +1,80 @@
+.titulo {
+    background-color:rgb(170, 31, 31);
+    color: #ccff00;
+    font-size: 60px;
+    gap: 300px;
+    font-family: broadway;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    align-items: center; 
+    text-align: center;        
+   
+    
+}
+
+.mi-imagen {
+    width: 220px;
+    height: auto;
+}
+
+.contenido-texto {
+    color: rgb(217, 247, 50);
+    -webkit-text-stroke: 2px rgb(228, 15, 15);
+    font-weight: bold;
+    font-family: inter;
+    line-height: 1.6;
+    font-size: 70px;
+}
+
+/*imagenes juntas*/
+.card-hamburguesa {
+    position: relative;        
+    width: 400px;              
+    border: 15px solid #d32f2f; 
+    border-radius: 30px;    
+    overflow: hidden;  
+    font-family: 'Arial Black', sans-serif;
+}
+
+.card-hamburguesa img {
+    width: 100%;            
+    display: block;
+}
+
+.texto-superior, .texto-inferior {
+    position: absolute;   
+    width: 100%;
+    text-align: center;
+    color: #ccff00;      
+    margin: 0;
+    font-size: 2.5rem;
+    text-shadow: 
+        -2px -2px 0 #000,  
+         2px -2px 0 #000,
+        -2px  2px 0 #000,
+         2px  2px 0 #000;
+}
+
+.texto-superior {
+    top: 10px;      
+}
+
+.texto-inferior {
+    bottom: 10px;       
+}
+
+.imagenes{
+    .contenedor-padre {
+    display: flex;       
+    gap: 10px;      
+    justify-content: center; 
+}
+
+.caja {
+    background-color: lightblue;
+    padding: 20px;
+    border: 1px solid blue;
+}
+
+}

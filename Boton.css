@@ -1,0 +1,24 @@
+ .boton {
+      background-color: #f72222;   
+      color: rgb(229, 241, 54);               
+      padding: 25px 35px;         
+      border: none;               
+      border-radius: 10px;         
+      cursor: pointer;             
+      transition: all 0.3s ease;  
+      font-family: Elephant; 
+      font-size: 40px;
+      
+    }
+
+    .boton:hover {
+      background-color: #E52922;  
+      transform: scale(1.1);       
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3); 
+    }
+
+.texto{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
